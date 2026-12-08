@@ -47,6 +47,7 @@ The output of Instumentation amplifier is given by
 
 **MODEL CALCULATION:**
 
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/ff5c34c1-9098-4e51-a12a-1e2ef2afe89c" />
 
 
 **RESULT:**
